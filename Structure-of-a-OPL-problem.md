@@ -1,15 +1,12 @@
 ## Thoughts about a next gen OPL
 
-This document will start to organize how we want a next generation of the OPL to look like. In short, the OPL will still just be a large set of pg problems, however if organized better, it will be easier to sift through problems we want
+This document will start to organize how we want a next generation of the OPL to look like. In short, the OPL will still just be a large set of pg problems, however if organized better, it will be easier to sift through problems we want. 
 
-Which tags are mandatory?
-Which tags are optional? 
-Which tags are unique?
 
 ### Future Features
 
 * better search capabilities
-* Some code analyzing (which variables are used/not used, ...) -- AST (abstract ... .. )  [https://stackoverflow.com/questions/49261862/parsing-perl-5-and-examining-the-syntax-tree/49283285#49283285](stacker perl code tree structure)
+* Some code analyzing (which variables are used/not used, ...) -- AST (abstract ... .. )  [stacker perl code tree structure](https://stackoverflow.com/questions/49261862/parsing-perl-5-and-examining-the-syntax-tree/49283285#49283285)
 
 * An interface to evaluate problems
   - report bad problems
@@ -61,3 +58,8 @@ This is for collections (Problem sets, Homework Sets, Gateway Quizzes, ...) as a
 * does set depend on previous set? 
 * other resources
    
+### Questions about the tag structure
+
+* Which tags are mandatory?
+* Which tags are optional? 
+* Which tags are unique?
